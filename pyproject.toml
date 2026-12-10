@@ -10,7 +10,7 @@ dependencies = [
     "google-api-python-client>=2.203.0",
     "google-auth>=2.63.3",
     "psycopg[binary]>=3.3.9",
-    "pydantic-ai-slim[anthropic]>=2.78.0",
+    "pydantic-ai-slim[google]>=2.78.0",
     "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.4",
 ]
